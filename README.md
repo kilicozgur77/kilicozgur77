@@ -80,6 +80,7 @@ flowchart LR
 | [**cnc-chatter-stability-ai**](https://github.com/kilicozgur77/cnc-chatter-stability-ai) | Milling Chatter Detection & Stability Lobe Modeling | `Machine Dynamics` · `FFT` · `RBF-SVM` · `Random Forest` | Active |
 | [**industrial-surface-defect-cnn**](https://github.com/kilicozgur77/industrial-surface-defect-cnn) | Aluminum / PVD Coating Surface Defect Inspection | `PyTorch` · `Depthwise CNN` · `Grad-CAM XAI` | Active |
 | [**green-conveying-energy-optimizer**](https://github.com/kilicozgur77/green-conveying-energy-optimizer) | Pneumatic Conveying Leakage & CO₂ / Energy Monitoring | `Digital Twin` · `Isolation Forest` · `ESG` | Active |
+| [**din-iso-engineering-spec-assistant**](https://github.com/kilicozgur77/din-iso-engineering-spec-assistant) | Machinery Directive (`2006/42/EC`) & DIN EN ISO RFQ Compliance Auditor | `Scaled Dot-Product Attention` · `NLP` · `ISO 12100/13849-1` | Active |
 
 ---
 
