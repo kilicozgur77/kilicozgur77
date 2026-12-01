@@ -78,7 +78,7 @@ flowchart LR
 | :--- | :--- | :--- | :--- |
 | [**ai-predictive-maintenance**](https://github.com/kilicozgur77/ai-predictive-maintenance) | Bearing & Drivetrain Condition Monitoring | `FFT` · `LSTM Autoencoder` · `Isolation Forest` · `RUL` | Active |
 | [**cnc-chatter-stability-ai**](https://github.com/kilicozgur77/cnc-chatter-stability-ai) | Milling Chatter Detection & Stability Lobe Modeling | `Machine Dynamics` · `FFT` · `RBF-SVM` · `Random Forest` | Active |
-| **industrial-surface-defect-cnn** | Aluminum / PVD Coating Surface Defect Inspection | `Depthwise CNN` · `Transfer Learning` · `Grad-CAM` | Planned |
+| [**industrial-surface-defect-cnn**](https://github.com/kilicozgur77/industrial-surface-defect-cnn) | Aluminum / PVD Coating Surface Defect Inspection | `PyTorch` · `Depthwise CNN` · `Grad-CAM XAI` | Active |
 | **green-conveying-energy-optimizer** | Pneumatic Conveying Leakage & $CO_2$ / Energy Monitoring | `Time Series` · `Anomaly Detection` · `ESG` | Planned |
 
 ---
